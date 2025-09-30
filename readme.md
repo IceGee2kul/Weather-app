@@ -1,0 +1,1 @@
+This is one of my beginner projects with simple html css and js.
